@@ -1,10 +1,9 @@
-## Table of Contents
+# DBC Specification
 ### [NS_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
 ### [BU_: Board Units](/nberlette/canbus/wiki/Board-Units)
 ### [BO_: Messages](/nberlette/canbus/wiki/Messages)
 ### [SG_: Signals](/nberlette/canbus/wiki/Signals)
 ### [SG_: Multiplexers](/nberlette/canbus/wiki/Multiplexers)
-
 ---
 
 ### [BA_: Attributes](/nberlette/canbus/wiki/Attributes)
