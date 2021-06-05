@@ -1,13 +1,13 @@
 # `BO_:` Messages
 
+## Syntax
+
 ```
 BO_ <CAN-ID> <MessageName>: <Length> <SendingNode>
 ```
-
 * `CAN-ID`: in decimal (not hex), must be unique and not repeated in the document.
 * `Length`: in bytes.  
 
------
 
 ## Message Attributes
 
