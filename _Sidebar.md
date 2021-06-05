@@ -1,6 +1,4 @@
-Welcome to the CANBUS Wiki!
-
-[DBC Specification](/nberlette/canbus/wiki/)
+[Boilerplate Template](/nberlette/canbus/wiki/Boilerplate-Template)
 ---
 [NS_ New Symbols](/nberlette/canbus/wiki/New-Symbols)
 
@@ -17,6 +15,4 @@ Welcome to the CANBUS Wiki!
 [VAL_ Values](/nberlette/canbus/wiki/Values)
 
 ---
-[Boilerplate Template](/nberlette/canbus/wiki/Boilerplate-Template)
-
 [Acknowledgements](/nberlette/canbus/wiki/Acknowledgements)
