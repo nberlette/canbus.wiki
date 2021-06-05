@@ -12,4 +12,4 @@
 ### [VAL_: Values](/nberlette/canbus/wiki/Values)
 ---
 
-## [![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-8dddff)](/nberlette/canbus/wiki/Acknowledgements) [![MIT License](https://img.shields.io/badge/License-MIT-blue)](/nberlette/canbus/LICENSE.md)
+[![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-8dddff)](/nberlette/canbus/wiki/Acknowledgements) [![MIT License](https://img.shields.io/badge/License-MIT-blue)](/nberlette/canbus/LICENSE.md)
