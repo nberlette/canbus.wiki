@@ -1,4 +1,4 @@
-# Board Units
+# `BU_:` Board Units
 
 Also known as Nodes, ECUs, Transmitters/Receivers, Producers/Consumers, etc.
 
