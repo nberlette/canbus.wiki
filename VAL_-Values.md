@@ -1,5 +1,7 @@
 # VAL_ Values
-Essentially a Key-Value map for Signal data. Allows DBC interpreters to output human-readable strings for raw Signal values. 
+Essentially a basic Key-Value map for Signal data. 
+
+Allows DBC interpreters to output human-readable strings for raw Signal values. 
 
 ## Syntax
 > Usually positioned at the bottom of the document, adjacent to [Attributes](BA_-Attributes.md)
