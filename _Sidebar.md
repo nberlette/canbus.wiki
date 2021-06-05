@@ -7,7 +7,6 @@
 
 ### [SG_: Signals](/nberlette/canbus/wiki/Signals)
 > [Attributes](/nberlette/canbus/wiki/Attributes#signal-attributes)
-
 > [Multiplexers](/nberlette/canbus/wiki/Multiplexers)
 
 ---
@@ -18,5 +17,4 @@
 
 ---
 > [DBC Boilerplate](/nberlette/canbus/wiki/Boilerplate-Template)
-
 > [Acknowledgements](/nberlette/canbus/wiki/Acknowledgements)
