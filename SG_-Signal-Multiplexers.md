@@ -1,4 +1,4 @@
-# `SG_:` Multiplexed Signals
+# `SG_:` Signal Multiplexers
 
 
 ## Syntax
