@@ -1,4 +1,5 @@
-## [DBC Boilerplate](/nberlette/canbus/wiki/Boilerplate-Template)
+## [![DBC Boilerplate](https://img.shields.io/badge/DBC-Boilerplate-red)](/nberlette/canbus/wiki/Boilerplate-Template)
+
 ### [NS_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
 ### [BU_: Board Units](/nberlette/canbus/wiki/Board-Units)
 ### [BO_: Messages](/nberlette/canbus/wiki/Messages)
@@ -16,4 +17,4 @@
 ### [VAL_: Values](/nberlette/canbus/wiki/Values)
 
 ---
-> [Acknowledgements](/nberlette/canbus/wiki/Acknowledgements)
+[![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-blue)](/nberlette/canbus/wiki/Acknowledgements)
