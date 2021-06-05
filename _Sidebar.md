@@ -5,6 +5,8 @@
 ### [SG_: Signals](/nberlette/canbus/wiki/Signals)
 > #### [Multiplexers](/nberlette/canbus/wiki/Multiplexers)
 
+---
+
 ### [BA_: Attributes](/nberlette/canbus/wiki/Attributes)
 > #### [Message Attributes](/nberlette/canbus/wiki/Attributes#message-attributes)
 
