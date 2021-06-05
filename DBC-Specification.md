@@ -1,14 +1,8 @@
-# DBC Specification
-
-## Network
-
-### Version
-
-`VERSION "<Number>"`
-
-### Bus Speed
+## Document Header
 
 ```
+VERSION "<Number>"
+
 BS_: [speed-kbit/s]
 ```
 
@@ -18,13 +12,11 @@ BS_: [speed-kbit/s]
 BU_: Node1 Node2 Node3 Node4
 ```
 
-List of all Board Units (Nodes) in the Network. Also known as NetworkNodes, ECUs, Transmitters/Receivers, Producers/Consumers, SendingNodes/ReceivingNodes, etc.
+List of all Board Units in the Network. Also known as Nodes, ECUs, Transmitters/Receivers, Producers/Consumers, etc.
 
 ------
 
-## Messages, Signals, and Comments
-
-### Messages
+## Messages
 
 ```
 BO_ <CAN-ID> <MessageName>: <MessageLength> <SendingNode>
@@ -33,20 +25,20 @@ BO_ <CAN-ID> <MessageName>: <MessageLength> <SendingNode>
 * [CAN-ID]: in decimal (not hex), must be unique and not repeated in the document.
 * [MessageLength]: in bytes.  
 
-### Signals
+## Signals
 
 ```
  SG_ <Mnemonic> : <StartBit>|<BitLength>@<ByteOrder><+Unsigned|-Signed> (<factor>,<offset>) [<min>|<max>] "[unit]" [Receivers]
 ```
 * [SignedValue]: + = unsigned; - = signed  
-* [ByteOrder] (endianness): 1 = little-endian, Intel; 0 = big-endian, Motorola  
-#### `[<min>|<max>]`: relative to **factor**. Example scenarios:
-- ```SG_ BattVoltage : 0|8@1+ (.1,0) [0|25.5] "volts" Vector__XXX```
-  - **0.1** (factor)  x **255** (8-bit range) = **25.5**
-- ```SG_ EngineRPM : 8|12@1+ (0.125,0) [0|512] "" Vector__XXX```  
-  - 12-bit signal (0-4095 decimal)  if factor=0.125, `(0.125,0)`, then 0 to 512, `[0|512]`, is an acceptable range
-- ```SG_ FuelLevel : 8|16@1+ (0.00625,0) [0|16.5] "gallons" Vector__XXX```  
-  - 16-bit signal (0-65535 decimal) if factor=0.00625, `(0.00625,0)`, then 0 to 16.5, `[0|16.5]`, is an acceptable range
+* [ByteOrder] (endianness): 1 = little-endian, Intel; 0 = big-endian, Motorola 
+* `[<min>|<max>]`: relative to **factor**. Example scenarios:
+  - ```SG_ BattVoltage : 0|8@1+ (.1,0) [0|25.5] "volts" Vector__XXX```
+    - **0.1** (factor)  x **255** (8-bit range) = **25.5**
+  - ```SG_ EngineRPM : 8|12@1+ (0.125,0) [0|512] "" Vector__XXX```  
+    - 12-bit signal (0-4095 decimal)  if factor=0.125, `(0.125,0)`, then 0 to 512, `[0|512]`, is an acceptable range
+  - ```SG_ FuelLevel : 8|16@1+ (0.00625,0) [0|16.5] "gallons" Vector__XXX```  
+    - 16-bit signal (0-65535 decimal) if factor=0.00625, `(0.00625,0)`, then 0 to 16.5, `[0|16.5]`, is an acceptable range
 
 ### Multiplexed Signals
 
@@ -60,14 +52,12 @@ BO_ <CAN-ID> <MessageName>: <MessageLength> <SendingNode>
 ### Signal Values
 
 ```
-VAL_ <CAN-ID> <SignalsName> <Name|Definition> ;
+VAL_ <CAN-ID> <SignalName> <Name|Definition> ;
 ```
-
-#### Value Table
 ```
 VAL_TABLE_ <Name> <Definition> ;
 ```
-List of `IntValue "StringValue"` pairs, separated by whitespaces
+* List of `IntValue "StringValue"` pairs, separated by whitespaces
 
 ### Comments
 
@@ -85,17 +75,18 @@ CM_ SG_  <CAN-ID> <SignalName> "<Comments>" ;
 
 ------
 
-## Attributes, Defaults, Definitions
+## Attributes
 
-Attributes can be specified for Nodes (BU_), Messages (BO_), and Signals (SG_). The symbols can be pretty confusing, but most attributes have 3 key parts:
+Attributes can be specified for Nodes (BU_), Messages (BO_), and Signals (SG_). While the symbols are somewhat ambiguous, most attributes have 3 key parts:
 
-### Attributes
+### Syntax
 
 `BA_ "<AttributeName>" [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] <AttributeValue>;`
 
-[BA_]: The Attribute. Specifies type, NodeName/CAN-ID/SignalName, and value(s).
+`BA_`: The Attribute. Specifies type, NodeName/CAN-ID/SignalName, and value(s). 
+- `AttributeName` must have a corresponding definition to be considered valid (see below)
 
-### Attribute Definition
+### Definitions
 
 `BA_DEF_ [BU_|BO_|SG_] "<AttributeName>" <DataType> [Config];`  
 
@@ -108,7 +99,7 @@ FLOAT    | floating point      | `<min> <max>`
 STRING   | string              |
 ENUM     | enumeration         | `"<Value0>","<Value1>"...`
 
-### Default Definition
+### Defaults
 
 `BA_DEF_DEF_ "<AttributeName>" ["]<DefaultValue>["];`
 
