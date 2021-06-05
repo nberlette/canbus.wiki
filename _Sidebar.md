@@ -17,6 +17,6 @@
 
 ---
 ### Resources
-## [![DBC Boilerplate Template](https://img.shields.io/badge/DBC-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template)
+[![DBC Boilerplate Template](https://img.shields.io/badge/DBC-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template)
 ---
 [![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-blue)](/nberlette/canbus/wiki/Acknowledgements) [![MIT License](https://img.shields.io/badge/-MIT%20License-01c8ac)](/nberlette/canbus/LICENSE.md)
