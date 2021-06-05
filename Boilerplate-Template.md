@@ -1,6 +1,4 @@
-## Boilerplate Template
-
-**Freebie!** Here's a .dbc template, specifically made to help speed up your DBC-creation time.
+**Freebie!** Here's a boilerplate specifically made to help speed up your DBC-creation time.
 
 ```
 VERSION "1.0.0"
@@ -38,10 +36,6 @@ NS_ :
 BS_: 
 
 BU_: Vector__XXX
-
-CM_ "----------------------------------------------" ;
-CM_ " MESSAGE DEFINITION + SIGNAL, VALUES, COMMENT " ;
-CM_ "----------------------------------------------" ;
 
 BO_ 123 MessageName: 8 Vector__XXX
  SG_ Signal001 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
