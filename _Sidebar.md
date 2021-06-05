@@ -5,8 +5,6 @@
 ### [BO_: Messages](/nberlette/canbus/wiki/Messages)
 ### [SG_: Signals](/nberlette/canbus/wiki/Signals)
 ### [MUL_: Multiplexers](/nberlette/canbus/wiki/Multiplexers)
----
-
 ### [BA_: Attributes](/nberlette/canbus/wiki/Attributes)
 ### [CM_: Comments](/nberlette/canbus/wiki/Comments)
 ### [VAL_: Values](/nberlette/canbus/wiki/Values)
