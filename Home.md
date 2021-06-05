@@ -1,10 +1,13 @@
 # DBC Specification
 
-## Document Structure
+See the table of contents in the sidebar for information on syntax, examples, and definitions.
 
-### Header
+Here's a plain boilerplate you can use as a starting point for new documents.
+
+## Boilerplate
+
 ```
-VERSION "<Number>"
+VERSION ""
 
 NS_ : 
 	NS_DESC_
@@ -36,27 +39,29 @@ NS_ :
 	BU_EV_REL_
 	BU_BO_REL_
 
-BS_: [speed-kbit/s]
+BS_: 
+
+BU_: Vector__XXX
+
+CM_ "DBC Specification Boilerplate" ;
+
+BO_ 123 MessageName: 8 Vector__XXX
+ SG_ Signal001 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
+
+VAL_ 123 Signal001  0 "Disabled"  1 "Enabled" ;
+
+CM_ BO_  123  "Message Comment" ;
+CM_  SG_ 123  Signal001 "Signal Comment" ;
+
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardFD","ExtendedFD","J1939PG";
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN" ;
+
+BA_DEF_ BO_  "SystemMessageLongSymbol" STRING ;
+BA_DEF_DEF_  "SystemMessageLongSymbol" "";
+
+BA_DEF_ SG_  "SystemSignalLongSymbol" STRING ;
+BA_DEF_DEF_  "SystemSignalLongSymbol" "";
 ```
-
-### Board Units
-
-```
-BU_: Node1 Node2 Node3 Node4
-```
-
-List of all Board Units in the Network. Also known as Nodes, ECUs, Transmitters/Receivers, Producers/Consumers, etc.
-
-------
-
-<!-- Supported types:
-
-* cyclic  
-* triggered  
-* cyclicIfActive  
-* cyclicAndTriggered  
-* cyclicIfActiveAndTriggered  
-* none   -->
 
 ------
 
