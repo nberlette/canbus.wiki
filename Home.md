@@ -9,13 +9,11 @@
 7. [CM_: Comments](/nberlette/canbus/wiki/Comments)
 8. [VAL_: Values](/nberlette/canbus/wiki/Values)
 
----
 
 ## Resources
 
-1. [Free Boilerplate Template](/nberlette/canbus/wiki/Boilerplate-Template)
+- [Free Boilerplate Template](/nberlette/canbus/wiki/Boilerplate-Template)
 
----
 
 ## More Information
 
