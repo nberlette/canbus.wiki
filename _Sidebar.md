@@ -1,4 +1,4 @@
-
+---
 [![DBC Boilerplate Template](https://img.shields.io/badge/Freebie-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template)
 ---
 # DBC Specification
@@ -14,3 +14,4 @@
 ### [VAL_: Values](/nberlette/canbus/wiki/Values)
 ---
 > [![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-blue)](/nberlette/canbus/wiki/Acknowledgements) [![MIT License](https://img.shields.io/badge/-MIT%20License-01c8ac)](/nberlette/canbus/LICENSE.md)
+---
