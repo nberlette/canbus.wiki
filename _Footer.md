@@ -1,4 +1,1 @@
-
-***
-
-_Maintained by [Nicholas Berlette](https://berlette.com) on [github.com](https://github.com/nberlette/canbus)_   &mdash;   [Acknowledgements](#Acknowledgements)
+[![MIT License](https://img.shields.io/badge/-MIT%20License-01c8ac)](https://github.com/nberlette/canbus/LICENSE.md)  [![Maintained by nberlette](https://img.shields.io/badge/Maintained%20by-Nicholas%20Berlette-red)](https://github.com/nberlette/canbus)  [![RememberJimmy.com](https://img.shields.io/badge/&#10084;-RememberJimmy.com-8dddff)](https://www.rememberjimmy.com) 
