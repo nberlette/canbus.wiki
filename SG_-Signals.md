@@ -1,10 +1,18 @@
-## Basic Syntax
+# `SG_:` Signals
+
+> Follows the parent Message Definition (BO_), without any blank lines between them.
+
+> Must begin with a single whitespace indentation.
+
+## Syntax
 ```
- SG_ <Mnemonic> : <StartBit>|<BitLength>@<ByteOrder><+Unsigned|-Signed> (<factor>,<offset>) [<min>|<max>] "[unit]" [Receivers]
+ SG_ <Mnemonic> : <StartBit>|<BitLength>@<Endianness><Signedness> (<factor>,<offset>) [<min>|<max>] "[unit]" [Receivers]
 ```
-`SignedValue`: + = unsigned; - = signed  
-`ByteOrder` (endianness): 1 = little-endian, Intel; 0 = big-endian, Motorola 
-`[<min>|<max>]`: relative to **factor**. See examples below.
+* `Signedness`: + = unsigned; - = signed  
+* `Endianness`: 1 = little-endian, Intel; 0 = big-endian, Motorola 
+* `factor`: decimal number multiplied with signal value (default `1`)
+* `offset`: decimal number added to signal value (default `0`)
+* `[<min>|<max>]`: relative to factor and offset. See below.
 
 ### Examples
 
