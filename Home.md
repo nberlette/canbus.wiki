@@ -1,4 +1,5 @@
-# Table of Contents [![DBC Boilerplate Template](https://img.shields.io/badge/Free-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template) [![Acknowledgements](https://img.shields.io/badge/-Acknowledgements-8dddff)](/nberlette/canbus/wiki/Acknowledgements) [![MIT License](https://img.shields.io/badge/License-MIT-blue)](/nberlette/canbus/LICENSE.md)
+# Table of Contents
+
 ## [NS_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
 ## [BU_: Board Units](/nberlette/canbus/wiki/Board-Units)
 ## [BO_: Messages](/nberlette/canbus/wiki/Messages)
