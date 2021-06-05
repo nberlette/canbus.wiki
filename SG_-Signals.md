@@ -31,13 +31,3 @@
 
 * [M]: If M than this signals contains a multiplexer identifier.  
 * [M-ID]: Signal definition is only used if the value of the multiplexer signal equals to this value.  
-
-## Signal Values
-
-```
-VAL_ <CAN-ID> <SignalName> <Name|Definition> ;
-```
-```
-VAL_TABLE_ <Name> <Definition> ;
-```
-* List of `IntValue "StringValue"` pairs, separated by whitespaces
