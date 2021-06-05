@@ -6,10 +6,10 @@ Allows DBC interpreters to output human-readable strings for raw Signal values.
 ## Syntax
 > Usually positioned at the bottom of the document, adjacent to [Attributes](BA_-Attributes.md)
 ```markdown
-VAL_ <MessageID> <SignalName>  <IntegerKey> "<StringValue>"  <Integer2> "<String2>";
+VAL_ <CAN-ID> <Signal>  <IntKey> "<StrVal>"  <IntKey_2> "<StrVal_2>";
 ```
-- `<MessageID>`: Parent Message's CAN-ID (in decimal)
-- `<SignalName>`: Corresponding Signal's Mnemonic Name (see [Signals](SG_-Signals.md))
+- `<CAN-ID>`: Parent Message's CAN-ID (in decimal)
+- `<Signal>`: Corresponding Signal's Mnemonic Name (see [Signals](SG_-Signals.md))
 - `<IntKey>`: Integer "Key" (decimal)
 - `<StrVal>`: String "Value"
 
