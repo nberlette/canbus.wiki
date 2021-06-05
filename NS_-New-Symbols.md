@@ -1,6 +1,6 @@
 # `NS_ :` New Symbols
 
-List of new symbol name definitions at the beginning of the document.
+List of New Symbol definitions at the beginning of the document.
 
 > This never changes (as far as I know), so I use the following snippet across all my DBC files.
 
