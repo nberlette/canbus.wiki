@@ -1,3 +1,5 @@
+`BA_:` Attributes
+
 Attributes can be specified for Nodes (BU_), Messages (BO_), and Signals (SG_). While the symbols are somewhat ambiguous, most attributes have 3 key parts:
 
 ### Syntax
