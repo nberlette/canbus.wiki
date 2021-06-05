@@ -1,5 +1,6 @@
 # DBC Specification
-## [![DBC Boilerplate Template](https://img.shields.io/badge/Freebie-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template)
+[![DBC Boilerplate Template](https://img.shields.io/badge/Freebie-Boilerplate%20Template-red)](/nberlette/canbus/wiki/Boilerplate-Template)
+---
 ### [NS_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
 ### [BU_: Board Units](/nberlette/canbus/wiki/Board-Units)
 ### [BO_: Messages](/nberlette/canbus/wiki/Messages)
