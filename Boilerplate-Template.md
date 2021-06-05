@@ -1,9 +1,9 @@
-Here's a plain boilerplate you can use as a starting point for new documents.
+## Boilerplate Template
 
-## Boilerplate
+**Freebie!** Here's a .dbc template, specifically made to help speed up your DBC-creation time.
 
 ```
-VERSION ""
+VERSION "1.0.0"
 
 NS_ : 
 	NS_DESC_
@@ -39,7 +39,9 @@ BS_:
 
 BU_: Vector__XXX
 
-CM_ "DBC Specification Boilerplate" ;
+CM_ "----------------------------------------------" ;
+CM_ " MESSAGE DEFINITION + SIGNAL, VALUES, COMMENT " ;
+CM_ "----------------------------------------------" ;
 
 BO_ 123 MessageName: 8 Vector__XXX
  SG_ Signal001 : 0|1@1+ (1,0) [0|1] "" Vector__XXX
@@ -49,12 +51,21 @@ VAL_ 123 Signal001  0 "Disabled"  1 "Enabled" ;
 CM_ BO_  123  "Message Comment" ;
 CM_  SG_ 123  Signal001 "Signal Comment" ;
 
-BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardFD","ExtendedFD","J1939PG";
-BA_DEF_DEF_  "VFrameFormat" "StandardCAN" ;
+CM_ "----------------------------------------------" ;
+CM_ "   ATTRIBUTE DEFINITIONS AND DEFAULTS BELOW   " ;
+CM_ "----------------------------------------------" ;
 
+BA_DEF_  "ProtocolType" STRING ;
+BA_DEF_DEF_  "ProtocolType" "CAN";
+BA_ "ProtocolType" "CAN";
+
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","StandardCAN_FD","ExtendedCAN_FD","J1939PG" ;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN" ;
 BA_DEF_ BO_  "SystemMessageLongSymbol" STRING ;
 BA_DEF_DEF_  "SystemMessageLongSymbol" "";
-
 BA_DEF_ SG_  "SystemSignalLongSymbol" STRING ;
 BA_DEF_DEF_  "SystemSignalLongSymbol" "";
+
+BA_ "VFrameFormat" BO_ 123 0;
+
 ```
