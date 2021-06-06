@@ -5,7 +5,7 @@
 > Must begin with a single whitespace indentation.
 
 ## Syntax
-```
+```perl6
  SG_ <Mnemonic> : <StartBit>|<BitLength>@<Endianness><Signedness> (<factor>,<offset>) [<min>|<max>] "[unit]" [Receivers]
 ```
 * `Signedness`: + = unsigned; - = signed  
@@ -16,15 +16,15 @@
 
 ### Examples
 
-```
+```perl6
  SG_ BattVoltage : 0|8@1+ (.1,0) [0|25.5] "volts" Vector__XXX
 ```
 - **0.1** (factor)  x **255** (8-bit range) = **25.5**
-```
+```perl6
  SG_ EngineRPM : 8|12@1+ (0.125,0) [0|512] "" Vector__XXX
 ```  
 - 12-bit signal (0-4095 decimal)  if factor=0.125, `(0.125,0)`, then 0 to 512, `[0|512]`, is an acceptable range
-```
+```perl6
  SG_ FuelLevel : 8|16@1+ (0.00625,0) [0|16.5] "gallons" Vector__XXX
 ```  
 - 16-bit signal (0-65535 decimal) if factor=0.00625, `(0.00625,0)`, then 0 to 16.5, `[0|16.5]`, is an acceptable range
