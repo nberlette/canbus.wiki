@@ -1,6 +1,6 @@
 # `CM_:` Comments
 
-```
+```perl6
 CM_ [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] "<Comments>";
 
 CM_  "<Comments>" ;
