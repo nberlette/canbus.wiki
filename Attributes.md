@@ -4,7 +4,7 @@ Attributes can be specified for Nodes (BU_), Messages (BO_), and Signals (SG_). 
 
 ### Syntax
 
-```
+```perl6
 BA_ "<AttributeName>" [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] <AttributeValue>;
 ```
 
@@ -13,7 +13,7 @@ BA_ "<AttributeName>" [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] <AttributeValue>;
 
 ### Definitions
 
-```
+```perl6
 BA_DEF_ [BU_|BO_|SG_] "<AttributeName>" <DataType> [Config];
 ```
 
@@ -28,7 +28,7 @@ ENUM     | enumeration         | `"<Value0>","<Value1>"...`
 
 ### Defaults
 
-```
+```perl6
 BA_DEF_DEF_ "<AttributeName>" ["]<DefaultValue>["];
 ```
 
