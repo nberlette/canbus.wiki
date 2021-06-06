@@ -3,7 +3,7 @@
 
 ## Syntax
 
-```
+```perl6
  SG_ <Mnemonic> [M|m<M-ID>] : <Start>|<Length>@<ByteOrder><+Unsigned|-Signed> (<factor>,<offset>) [<min>|<max>] "[unit]" [Receivers]
 ```
 
