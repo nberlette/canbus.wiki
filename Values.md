@@ -21,7 +21,7 @@ VAL_ 123 GearSelector  0 "P" 1 "R" 2 "N" 3 "D" ;
 ```perl6
 VAL_ 456 HandbrakeStatus  0 "Disengaged" 1 "Engaged" ;
 ```
-```
+```perl6
 VAL_ 789 HeadlightStatus  0 "Off" 1 "On" ;
 ```
 
