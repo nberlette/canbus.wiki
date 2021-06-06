@@ -1,6 +1,6 @@
 **Freebie!** Here's a boilerplate specifically made to help speed up your DBC-creation time.
 
-```
+```perl6
 VERSION "1.0.0"
 
 NS_ : 
