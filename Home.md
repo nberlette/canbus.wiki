@@ -1,19 +1,17 @@
 # Table of Contents
 
-1. [NS_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
-2. [BU_: Board Units](/nberlette/canbus/wiki/Board-Units)
-3. [BO_: Messages](/nberlette/canbus/wiki/Messages)
-4. [SG_: Signals](/nberlette/canbus/wiki/Signals)
-5. [MUL_: Multiplexers](/nberlette/canbus/wiki/Multiplexers)
-6. [BA_: Attributes](/nberlette/canbus/wiki/Attributes)
-7. [CM_: Comments](/nberlette/canbus/wiki/Comments)
-8. [VAL_: Values](/nberlette/canbus/wiki/Values)
-
+1. [NS\_: New Symbols](/nberlette/canbus/wiki/New-Symbols)
+2. [BU\_: Board Units](/nberlette/canbus/wiki/Board-Units)
+3. [BO\_: Messages](/nberlette/canbus/wiki/Messages)
+4. [SG\_: Signals](/nberlette/canbus/wiki/Signals)
+5. [MUL\_: Multiplexers](/nberlette/canbus/wiki/Multiplexers)
+6. [BA\_: Attributes](/nberlette/canbus/wiki/Attributes)
+7. [CM\_: Comments](/nberlette/canbus/wiki/Comments)
+8. [VAL\_: Values](/nberlette/canbus/wiki/Values)
 
 ## Resources
 
 - [Free Boilerplate Template](/nberlette/canbus/wiki/Boilerplate-Template)
-
 
 ## More Information
 

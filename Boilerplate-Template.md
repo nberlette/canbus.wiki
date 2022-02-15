@@ -4,7 +4,7 @@
 
     VERSION "1.0.0"
 
-    NS_ : 
+    NS_ :
       NS_DESC_
       BO_TX_BU_
       BA_DEF_DEF_
@@ -34,7 +34,7 @@
       BU_EV_REL_
       BU_BO_REL_
 
-    BS_: 
+    BS_:
 
     BU_: Vector__XXX
 
@@ -62,4 +62,3 @@
     BA_DEF_DEF_  "SystemSignalLongSymbol" "";
 
     BA_ "VFrameFormat" BO_ 123 0;
-

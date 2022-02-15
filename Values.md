@@ -8,7 +8,7 @@ Equates to a rudamentary Key-Value (`KV`) map for Signal data. Allows DBC interp
 
 Usually positioned at the bottom of the document, adjacent to **[Attributes](./Attributes.md)**.
 
----  
+---
 
 ## Syntax
 
@@ -21,7 +21,7 @@ Usually positioned at the bottom of the document, adjacent to **[Attributes](./A
 
 > **Note**: multiple pairs of values are permitted. Minimum of 1 pair required.
 
----  
+---
 
 ## Examples
 
@@ -29,10 +29,10 @@ Usually positioned at the bottom of the document, adjacent to **[Attributes](./A
 
     VAL_ 123 GearSelector  0 "P" 1 "R" 2 "N" 3 "D";
 
-> - `0` ` -> ` **`P`** (**park**)  
-> - `1` ` -> ` **`R`** (**reverse**)  
-> - `2` ` -> ` **`N`** (**neutral**)  
-> - `3` ` -> ` **`D`** (**drive**)
+> - `0` `->` **`P`** (**park**)
+> - `1` `->` **`R`** (**reverse**)
+> - `2` `->` **`N`** (**neutral**)
+> - `3` `->` **`D`** (**drive**)
 
 ### `HandbrakeStatus` (`boolean`)
 
@@ -45,5 +45,5 @@ Usually positioned at the bottom of the document, adjacent to **[Attributes](./A
 
     VAL_ 789 HeadlightStatus  0 "Off" 1 "On" ;
 
-> - `0` = **`"Off"`**  
-> - `1` = **`"On"`**  
+> - `0` = **`"Off"`**
+> - `1` = **`"On"`**

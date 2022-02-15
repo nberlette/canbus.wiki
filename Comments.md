@@ -6,10 +6,9 @@
 
     CM_  "<Comments>" ;
 
-
 ## Syntax (scoped)
 
-Comments have the ability to be scoped globally (default; meaning it applies to the file as a whole), or directed at one particular section of the file.  
+Comments have the ability to be scoped globally (default; meaning it applies to the file as a whole), or directed at one particular section of the file.
 
 ### [Board Unit](./Board-Units.md)
 

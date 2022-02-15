@@ -10,7 +10,7 @@ Located at the very top of the document, just after [`VERSION`](./Version.md).
 
 As far as I can tell, this doesn't change much between different files; so I use this as a snippet in all of mine:
 
-    NS_ : 
+    NS_ :
       NS_DESC_
       BO_TX_BU_
       BA_DEF_DEF_
