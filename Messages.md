@@ -1,15 +1,23 @@
-# `BO_:` Messages
+# Messages
+
+## Symbol
+
+    BO_
+
+Top-level block, no indentation and nothing immediately preceding on the line before it.
+
+Children of messages (signals) must be indented by one space.
 
 ## Syntax
 
-```perl6
-BO_ <CAN-ID> <MessageName>: <Length> <SendingNode>
-```
-* `CAN-ID`: in decimal (not hex), must be unique and not repeated in the document.
-* `Length`: in bytes.  
+    BO_ <CAN-ID> <MessageName>: <Length> <Transmitter>
 
+* `CAN-ID`: `decimal` (**not hex!**). Unique, no repeats.
+* `Length`: in `bytes` (**not bits!**).  
 
-## Message Attributes
+---  
+
+## Attributes
 
 These are commonly used Message Attributes, which are widely accepted by industry software.
 

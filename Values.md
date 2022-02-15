@@ -1,27 +1,49 @@
-# VAL_ Values
-Essentially a basic Key-Value map for Signal data. 
+# Values
 
-Allows DBC interpreters to output human-readable strings for raw Signal values. 
+Equates to a rudamentary Key-Value (`KV`) map for Signal data. Allows DBC interpreters to output human-readable strings from raw Signal input values.
+
+## Symbol
+
+    VAL_
+
+Usually positioned at the bottom of the document, adjacent to **[Attributes](./Attributes.md)**.
+
+---  
 
 ## Syntax
-> Usually positioned at the bottom of the document, adjacent to [Attributes](BA_-Attributes.md)
-```perl6
-VAL_ <CAN-ID> <Signal>  <IntKey> "<StrVal>"  <IntKey_2> "<StrVal_2>";
-```
-- `<CAN-ID>`: Parent Message's CAN-ID (in decimal)
-- `<Signal>`: Corresponding Signal's Mnemonic Name (see [Signals](SG_-Signals.md))
-- `<IntKey>`: Integer "Key" (decimal)
-- `<StrVal>`: String "Value"
+
+    VAL_ <ID> <SignalName>  Key_1 "Val_1" ... Key_N "Val_N";
+
+- `<ID>`: CAN-ID (`decimal`)
+- `SignalName`: Mnemonic (**[see signals](./Signals.md)**)
+- `Key_N`: Raw signal data (`integer`)
+- `Val_N`: Text descriptor (`string`)
+
+> **Note**: multiple pairs of values are permitted. Minimum of 1 pair required.
+
+---  
 
 ## Examples
-```perl6
-VAL_ 123 GearSelector  0 "P" 1 "R" 2 "N" 3 "D" ;
-```
-> Translation: If `GearSelector` = `0`, current gear is **P**. If `1` then gear is **R**, etc.
-```perl6
-VAL_ 456 HandbrakeStatus  0 "Disengaged" 1 "Engaged" ;
-```
-```perl6
-VAL_ 789 HeadlightStatus  0 "Off" 1 "On" ;
-```
 
+### `GearSelector` (`enum`)
+
+    VAL_ 123 GearSelector  0 "P" 1 "R" 2 "N" 3 "D";
+
+> - `0` ` -> ` **`P`** (**park**)  
+> - `1` ` -> ` **`R`** (**reverse**)  
+> - `2` ` -> ` **`N`** (**neutral**)  
+> - `3` ` -> ` **`D`** (**drive**)
+
+### `HandbrakeStatus` (`boolean`)
+
+    VAL_ 456 HandbrakeStatus  0 "Disengaged" 1 "Engaged";
+
+> - `0` = **`Disengaged`**
+> - `1` = **`Engaged`**
+
+### `HeadlightStatus` (`boolean`)
+
+    VAL_ 789 HeadlightStatus  0 "Off" 1 "On" ;
+
+> - `0` = **`"Off"`**  
+> - `1` = **`"On"`**  

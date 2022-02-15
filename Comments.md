@@ -1,13 +1,24 @@
-# `CM_:` Comments
+# Comments
 
-```perl6
-CM_ [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] "<Comments>";
+    CM_ [BU_|BO_|SG_] [Node|CAN-ID] [SignalName] "<Comments>";
 
-CM_  "<Comments>" ;
+## Syntax (global)
 
-CM_ BU_  <NodeId> "<Comments>" ;
+    CM_  "<Comments>" ;
 
-CM_ BO_  <CAN-ID> "<Comments>" ;
 
-CM_ SG_  <CAN-ID> <SignalName> "<Comments>" ;
-```
+## Syntax (scoped)
+
+Comments have the ability to be scoped globally (default; meaning it applies to the file as a whole), or directed at one particular section of the file.  
+
+### [Board Unit](./Board-Units.md)
+
+    CM_ BU_  <NodeId> "<Comments>" ;
+
+### [Message](./Messages.md)
+
+    CM_ BO_  <CAN-ID> "<Comments>" ;
+
+### [Signal](./Signals.md)
+
+    CM_ SG_  <CAN-ID> <SignalName> "<Comments>" ;

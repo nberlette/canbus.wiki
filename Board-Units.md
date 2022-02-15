@@ -1,18 +1,18 @@
-# `BU_:` Board Units
+# Board Units
 
-Also known as Nodes, ECUs, Transmitters/Receivers, Producers/Consumers, etc.
+Also known as Nodes, ECUs, Transmitters/Receivers, Producers/Consumers.
 
-> Usually a good idea to have `Vector__XXX` somewhere in the list, as a fallback Receiver Node.
+## Symbol
+
+    BU_:
 
 ## Syntax
 
-```perl6
-BU_: <NodeNames>
-```
-> `<NodeNames>`: list of string literals (no quotes), separated by whitespace
+    BU_: <NodeNames>
 
-## Example
+- `<NodeNames>`: list of string literals (no quotes), separated by whitespace
+> Usually a good idea to have `Vector__XXX` somewhere in the list, as a fallback Receiver Node.
 
-```perl6
-BU_: ABS DME DSC EKP KOMBI Vector__XXX
-```
+## Examples
+
+    BU_: ABS DME DSC EKP KOMBI Vector__XXX
