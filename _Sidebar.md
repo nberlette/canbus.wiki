@@ -1,45 +1,45 @@
 # Table of Contents
 
-1. [`VERSION`][url-wiki-version]
-2. [`NS_:` New Symbols][url-wiki-ns]
-3. [`BU_:` Board Units][url-wiki-bu]
-   - [Syntax](./Board-Units.md#syntax)
-   - [Examples](./Board-Units.md#examples)
-4. [`BO_:` Messages][url-wiki-bo]
-   - [Syntax](./Messages.md#syntax)
-   - [Attributes](./Messages.md#attributes)
-   - [Examples](./Messages.md#examples)
-5. [`SG_:` Signals][url-wiki-sg]
-   - [Syntax](./Signals.md#syntax)
-   - [Multiplexers](./Signals.md#multiplexers)
-   - [Attributes](./Signals.md#attributes)
-6. [`BA_:` Attributes][url-wiki-ba]
-   - [Syntax](./Attributes.md#syntax)
-   - [Definitions](./Attributes.md#attribute-definitions-badef)
-   - [Defaults](./Attributes.md#attribute-defaults-badefdef)
-7. [`CM_:` Comments][url-wiki-cm]
-   - [Syntax](./Comments.md#syntax-global)
-   - [Syntax (scoped)](./Comments.md#syntax-scoped)
-   - [Board Units](./Comments.md#board-unitboard-unitsmd)
-   - [Messages](./Comments.md#messagemessagesmd)
-   - [Signals](./Comments.md#signalsignalsmd)
-8. [`VAL_:` Values][url-wiki-val]
-   - [Syntax](./Values.md#syntax)
-   - [Examples](./Values.md#examples)
+1. [`VERSION`](./Version)
+2. [`NS_:` New Symbols](./New-Symbols)
+3. [`BU_:` Board Units](./Board-Units)
+   - [Syntax](./Board-Units#syntax)
+   - [Examples](./Board-Units#examples)
+4. [`BO_:` Messages](./Messages)
+   - [Syntax](./Messages#syntax)
+   - [Attributes](./Messages#attributes)
+   - [Examples](./Messages#examples)
+5. [`SG_:` Signals](./Signals)
+   - [Syntax](./Signals#syntax)
+   - [Multiplexers](./Signals#multiplexers)
+   - [Attributes](./Signals#attributes)
+6. [`BA_:` Attributes](./Attributes)
+   - [Syntax](./Attributes#syntax)
+   - [Definitions](./Attributes#attribute-definitions-badef)
+   - [Defaults](./Attributes#attribute-defaults-badefdef)
+7. [`CM_:` Comments](./Comments)
+   - [Syntax](./Comments#syntax-global)
+   - [Syntax (scoped)](./Comments#syntax-scoped)
+   - [Board Units](./Comments#board-unitboard-unitsmd)
+   - [Messages](./Comments#messagemessagesmd)
+   - [Signals](./Comments#signalsignalsmd)
+8. [`VAL_:` Values](./Values)
+   - [Syntax](./Values#syntax)
+   - [Examples](./Values#examples)
 
 ---
 
-[![DBC Boilerplate Template][badge-dbc-boilerplate]][url-wiki-boilerplate]
-[![J1939 DBC][badge-dbc-j1939]][url-dbc-j1939] [![BMW-E90.dbc][badge-dbc-e90]][url-dbc-e90] [![BMW-E39.dbc][badge-dbc-e39]][url-dbc-e39]  
-[![Acknowledgements][badge-ack]][url-wiki-ack] [![MIT License][badge-license]][url-wiki-license]
+<div align=center>
 
-[badge-dbc-boilerplate]: https://img.shields.io/badge/Boilerplate-Template.dbc-red.svg
+[![MIT License][badge-license]][url-wiki-license] [![DBC Boilerplate Template][badge-dbc-boilerplate]][url-wiki-boilerplate] [![badge-dbc-e90]][url-dbc-e90] [![badge-dbc-e39]][url-dbc-e39]
+
+</div>
+
+[badge-dbc-boilerplate]: https://img.shields.io/badge/-Boilerplate.dbc-red.svg?style=for-the-badge
 [badge-dbc-j1939]: https://img.shields.io/badge/-J1939-gray.svg
-
-[badge-dbc-e90]: https://img.shields.io/badge/-BMW E90-blue.svg
-[badge-dbc-e39]: https://img.shields.io/badge/-BMW E39-8dddff.svg
-[badge-ack]: https://img.shields.io/badge/-Acknowledgements-gray.svg
-[badge-license]: https://img.shields.io/badge/-MIT License-gray
+[badge-dbc-e90]: https://img.shields.io/badge/-E90.dbc-345.svg?style=for-the-badge&logo=bmw
+[badge-dbc-e39]: https://img.shields.io/badge/-E39.dbc-456.svg?style=for-the-badge&logo=bmw
+[badge-license]: https://img.shields.io/badge/-MIT-blue.svg?style=for-the-badge
 [url-wiki-boilerplate]: https://github.com/nberlette/canbus/wiki/Boilerplate-Template
 [url-wiki]: https://github.com/nberlette/canbus/wiki
 [url-wiki-version]: https://github.com/nberlette/canbus/wiki/Version
