@@ -12,30 +12,30 @@ Every auto manufacturer has their own proprietary "dictionary" which contains th
 
 ## DBC Specification
 
-1. [`VERSION`](./Version)
-2. [`NS_:` New Symbols](./New-Symbols)
-3. [`BU_:` Board Units](./Board-Units)
+1. **[`VERSION`](./Version)**
+2. **[`NS_:` New Symbols](./New-Symbols)**
+3. **[`BU_:` Board Units](./Board-Units)**
    - [Syntax](./Board-Units#syntax)
    - [Examples](./Board-Units#examples)
-4. [`BO_:` Messages](./Messages)
+4. **[`BO_:` Messages](./Messages)**
    - [Syntax](./Messages#syntax)
    - [Attributes](./Messages#attributes)
    - [Examples](./Messages#examples)
-5. [`SG_:` Signals](./Signals)
+5. **[`SG_:` Signals](./Signals)**
    - [Syntax](./Signals#syntax)
    - [Multiplexers](./Signals#multiplexers)
    - [Attributes](./Signals#attributes)
-6. [`BA_:` Attributes](./Attributes)
+6. **[`BA_:` Attributes](./Attributes)**
    - [Syntax](./Attributes#syntax)
    - [Definitions](./Attributes#attribute-definitions-badef)
    - [Defaults](./Attributes#attribute-defaults-badefdef)
-7. [`CM_:` Comments](./Comments)
+7. **[`CM_:` Comments](./Comments)**
    - [Syntax](./Comments#syntax-global)
    - [Syntax (scoped)](./Comments#syntax-scoped)
    - [Board Units](./Comments#board-unitboard-unitsmd)
    - [Messages](./Comments#messagemessagesmd)
    - [Signals](./Comments#signalsignalsmd)
-8. [`VAL_:` Values](./Values)
+8. **[`VAL_:` Values](./Values)**
    - [Syntax](./Values#syntax)
    - [Examples](./Values#examples)
 
