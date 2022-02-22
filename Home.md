@@ -6,7 +6,11 @@ These nodes communicate with each other in a way that is, for the most part, unr
 
 ## How are `.dbc` files created?
 
-Every auto manufacturer has their own proprietary "dictionary" which contains the mappings of their platform's specific adjustment factors/offsets, labels, and units, used to translate the raw sensor values into meaningful data points. Sometimes these dictionaries (or "databases", "documents") are leaked online, or sold by a disgruntled (former) employee. In most cases, however, enthusiasts such as myself spend countless hours, usually in their own vehicles, reverse-engineering the translations into `.dbc` files. This is very much a work in progress. 
+Every auto manufacturer has their own proprietary "dictionary" which contains the mappings of their platform's specific adjustment factors/offsets, labels, and units, used to translate the raw sensor values into meaningful data points.  
+
+Sometimes these dictionaries (or "databases", "documents") are leaked online, or sold by a disgruntled (former) employee. In most cases, however, enthusiasts such as myself spend countless hours - usually in their own vehicles - reverse-engineering the translations into `.dbc` files.  
+
+This is very much a work in progress. 
 
 ---
 
