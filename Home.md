@@ -12,7 +12,15 @@ Every auto manufacturer has their own proprietary "dictionary" which contains th
 
 Sometimes these dictionaries (or "databases", "documents") are leaked online, or sold by a disgruntled (former) employee. In most cases, however, enthusiasts such as myself spend countless hours - usually in their own vehicles - reverse-engineering the translations into `.dbc` files.  
 
-This is very much a work in progress.
+> [!IMPORTANT]
+>
+> This Wiki is very much a **_work in progress_**. If you see a mistake, please [create an issue].
+>
+> Since this is a **living document**, any improvements and other community contributions are warmly welcomed! 
+> 
+> Thanks for stopping by!
+
+[create an issue]: https://github.com/nberlette/canbus/issues/new?labels=wiki&title=%5Bwiki%5D%3A%20&assignees=nberlette
 
 ---
 
